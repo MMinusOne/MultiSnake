@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI", "GUI\GUI.csproj", "{2FD01380-69E0-4767-B8C9-6F56D441C477}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2FD01380-69E0-4767-B8C9-6F56D441C477}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FD01380-69E0-4767-B8C9-6F56D441C477}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FD01380-69E0-4767-B8C9-6F56D441C477}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FD01380-69E0-4767-B8C9-6F56D441C477}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17D35381-0FD4-4FC2-A3E8-A10B7991CF24}
+	EndGlobalSection
+EndGlobal
